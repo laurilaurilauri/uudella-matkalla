@@ -11,7 +11,9 @@ Background and ground rules are in CLAUDE.md. Lauri makes all commits himself.
 
 ## Next actions
 
-**Visual update** (one longer design session, top bar + bottom bar + colours + font together, so they match). Sketches: ulkoasukokeilu.pdf in OneDrive (Random omia juttuja → nettisivuun liittyvää).
+### Visual update
+
+(one longer design session, top bar + bottom bar + colours + font together, so they match). Sketches: ulkoasukokeilu.pdf in OneDrive (Random omia juttuja → nettisivuun liittyvää).
 
 - **Top bar** that stays visible when scrolling, showing "Matkalla". Inspired by [Kansallisgalleria](https://kokoelma.kansallisgalleria.fi/en/).
 - **Bottom bar** with some information, in an accent colour that matches the top bar. If possible with a wide, horizontal drawing, for a distinct and professional feel.
@@ -19,8 +21,14 @@ Background and ground rules are in CLAUDE.md. Lauri makes all commits himself.
   - background #f6ecd4 (cream), text #0e0603 (near-black)
   - colours #f75952 (red), #ffce84 (yellow), #74b7b2 (teal), #f6f6f6 (off-white), #b17d71 (brown)
   - Idea from the sketches: drawings on white "cards" on the cream background, each with a coloured strip (below, above, or both), colours taking turns.
-- **Font:** not decided yet. Compare a few options side by side.
+- **Font:** not decided yet. Compare a few options side by side. Inspiration found! [Espoon teatteri](https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/), looks so nice
 - **How:** first a separate test page with 2–3 versions, checked on desktop and phone. Only the chosen version goes into the site. Story pages get the same colours and font.
+
+### Other ideas
+
+- Possibly using a very large font size when user opens website, with a colored "Matkalla" header?
+  - When scrolls down, the header shrinks into a small top bar
+- Self-drawn header to the site?
 
 ## Later
 
