@@ -5,7 +5,7 @@ subtitle: © LAURI PRUDANT 2026
 
 ## Levon ja tekemisen hetket
 
-![Myrsky merellä](../images/myrsky-merella-tilava.jpg)
+[![Myrsky merellä](../images/myrsky-merella-tilava.jpg)](stories/myrsky-merella.md)
 ![Vauhdikas lasku](../images/vauhdikas-lasku-tilava.jpg)
 ![Herran lepotauko](../images/herran-lepotauko-tilava.jpg)
 
