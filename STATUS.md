@@ -15,13 +15,57 @@ Background and ground rules are in CLAUDE.md. Lauri makes all commits himself.
 
 (one longer design session, top bar + bottom bar + colours + font together, so they match). Sketches: ulkoasukokeilu.pdf in OneDrive (Random omia juttuja → nettisivuun liittyvää).
 
-- **Top bar** that stays visible when scrolling, showing "Matkalla". Inspired by [Kansallisgalleria](https://kokoelma.kansallisgalleria.fi/en/).
-- **Bottom bar** with some information, in an accent colour that matches the top bar. If possible with a wide, horizontal drawing, for a distinct and professional feel.
-- **Colour scheme:** favourite is hilda06 from [Chromotome](https://kgolid.github.io/chromotome-site/):
-  - background #f6ecd4 (cream), text #0e0603 (near-black)
-  - colours #f75952 (red), #ffce84 (yellow), #74b7b2 (teal), #f6f6f6 (off-white), #b17d71 (brown)
-  - Idea from the sketches: drawings on white "cards" on the cream background, each with a coloured strip (below, above, or both), colours taking turns.
-- **Font:** not decided yet. Compare a few options side by side. Inspiration found! [Espoon teatteri](https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/), looks so nice
+- **Color schemes**
+
+  - Four alternating color schemes, that change when refreshing the site or pressing any of the three dots that follow the "Matkalla" text in the header
+
+    - First
+      - text: `#ECEDDD` (warm off-white, cream)
+      - dots: `#4A3E96` (deep indigo-violet)
+      - background: `#73BCBB` (soft muted teal)
+    - Second
+      - text: `#83B5B3` (soft sage teal)
+      - dots: `#7B7084` (muted dusty mauve, grey-purple)
+      - background: `#F4ECD7` (warm cream, parchment)
+    - Third
+      - text: `#F4ECD7` (warm cream, parchment)
+      - dots: `#D99ADC` (soft orchid pink-lilac)
+      - background: `#7B7084` (muted dusty mauve, grey-purple)
+
+    - Fourth
+      - text: `#7B7084` (muted dusty mauve, grey-purple)
+      - dots: `#D99ADC` (soft orchid pink-lilac)
+      - background: `#F7D18E` (warm pale amber, honey yellow)
+    - Fifth (optional, should be 4 in total in any case)
+      - text: `#7E727A` (warm taupe grey, slightly rosy)
+      - dots: `#E7EAEF` (pale cool grey, near-white with a hint of blue)
+      - background: `#EAA2AD` (dusty rose pink)
+
+- **Page background**:
+
+  - Stays white as it currently is, gives the images a nice floating vibe since you can't see where their frame ends
+
+- **Top bar** 
+
+  - Font change, to "Urbanist". Examples are in my planning powerpoint. Much larger font, heavier, not in all-caps anymore, follows the color schemes specified above
+  - Matkalla text followed by three large dots
+    - Matkalla text one color, the three dots another, the top bar background a third
+    - "Lauri Prudant 2026" text moves to the bottom bar of the site
+  - In the future, the bar could stay visible when scrolling, showing "Matkalla". Inspired by [Kansallisgalleria](https://kokoelma.kansallisgalleria.fi/en/)
+
+- **Bottom bar** with some information, in an accent colour that matches the top bar, replaces current "Coming soon" section completely
+
+  - In the future with a wide, horizontal drawing, for a distinct and professional feel
+
+- **Colour scheme:** 
+
+  - the idea is to use 3-4 color schemes that change the accent colors of the page plus the top bar and bottom bar
+
+- **Font:** Inspiration found! [Espoon teatteri](https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/), looks so nice
+
+  - chose to go with "Urbanist"
+  - Whole gallery section uses "Urbanist". Headers of stories changed to "Urbanist" too, but the main text remains as "Inter" for readability
+
 - **How:** first a separate test page with 2–3 versions, checked on desktop and phone. Only the chosen version goes into the site. Story pages get the same colours and font.
 
 ### Other ideas
