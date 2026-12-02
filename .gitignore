@@ -1,2 +1,8 @@
 .DS_Store
 originals/
+
+# ignore all .pptx files
+*.pptx
+
+# ignore folder named "ignore-from-git"
+ignore-from-git/
