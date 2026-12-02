@@ -18,6 +18,11 @@ Lauri's hand-built online gallery of drawings, mostly from travels in South Amer
 - Current progress, the plan and decisions are in STATUS.md. Read it at the start of a session and keep it updated as work progresses.
 - How to write STATUS.md: it is for Lauri to read first, so readability comes before completeness. Plain language, short sections, no clutter. Use inline `code` only when really necessary (e.g. a command to type); write file and folder names as plain text otherwise. Remove completed work, except the most recently completed step, which stays under "Last completed" (plain text, not struck through) so it's clear where things left off. Record decisions briefly with the reason.
 - Image and audio names: lowercase, hyphens between words, no ä/ö, ending in `.jpg` / `.mp3` (e.g. `myrsky-merella-tilava.jpg`, `garageband1-faded.mp3`). Links must match exactly: GitHub Pages is case-sensitive (`.jpg` ≠ `.JPG`), macOS is not.
+- Formatting rules for `README.md`, `STATUS.md` and `DECISIONS.md`
+  - Do not use semicolons or hyphens
+  - Do not use dotted subsection titles as in "**Content.**"
+  - Prefer brief descriptions over bloated text, to keep the file readable
+  - Do not use dots after bullet points
 
 ## Goal
 
