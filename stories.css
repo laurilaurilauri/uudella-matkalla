@@ -9,7 +9,7 @@
         .story-image { width: 600px; flex-shrink: 0; }
         .story-image img { width: 100%; border: 1px solid #fcf9f9; }
         .story-text { flex: 1; line-height: 1.6; margin-top: 80px; /* Adjust this value to set text height */ }
-        .story-text h1 { font-weight: 500;  /* story title: Medium, less bold than the default 700 */
+        .story-text h1 { font-weight: 300;  /* story title: Medium, less bold than the default 700 */
                          font-family: 'Urbanist', sans-serif; }  /* title font; the story text stays Inter */
         
         .music-credit {
@@ -25,7 +25,7 @@
     font-weight: 400;             /* normal; 500 = slightly heavier */
     margin-top: 1px; /* small margin to separate from text */
     padding: 8px 16px;            /* button size: top/bottom, sides */
-    background-color: #e6e6e6;    /* light grey */
+    background-color: #e6e6e6d2;    /* light grey */
     color: #000;
     border: 0;                    /* no outline */
     border-radius: 4px;           /* slightly rounded corners (999px = pill shape) */

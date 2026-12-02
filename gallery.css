@@ -16,8 +16,8 @@ body {
     background: var(--bg);
     text-align: center;          /* "Matkalla" + dots centred together */
     font-family: 'Urbanist', sans-serif;
-    font-size: 10.8vw;           /* title size, follows the screen width (vw = % of width) */
-    padding: calc(0.26em + 44px) 0.45em calc(0.33em + 44px);  /* bar height: space above / sides / below */
+    font-size: 8.5vw;           /* title size, follows the screen width (vw = % of width) */
+    padding: calc(0.25em + 40px) 0.45em calc(0.25em + 40px);  /* bar height: space above / sides / below */
 }
 .topbar h1 {
     font-size: 1em;              /* = the size set on .topbar above */
@@ -113,8 +113,8 @@ body {
     background: var(--bg);
     color: var(--text);
     font-family: 'Urbanist', sans-serif;
-    font-size: 3.3rem;           /* text size (phones: see mobile part below) */
-    font-weight: 800;            /* 700 = bold, 900 = heaviest */
+    font-size: 3.0rem;           /* text size (phones: see mobile part below) */
+    font-weight: 700;            /* 700 = bold, 900 = heaviest */
 }
 
 /* 6. ANIMATION */
