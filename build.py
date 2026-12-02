@@ -298,7 +298,7 @@ def tile_html(size, image_src, alt, story_href=None):
 
 def build_gallery():
     """Return (site_title, html_block) for the part of index.html between the markers."""
-    settings, body = split_front_matter(GALLERY_MD, ["title", "subtitle"], ["title"])
+    settings, body = split_front_matter(GALLERY_MD, ["title", "footer"], ["title"])
 
     # First collect sections: each is [heading, line_no, [tiles]], where a
     # tile is (image_src, alt, story_href or None).
@@ -342,15 +342,13 @@ def build_gallery():
            f"        <h1>{html.escape(settings.get('title', ''))}"
            # the three dots: one button, clicking it changes the colour theme (gallery.js)
            '<button class="dots" type="button" aria-label="Vaihda väriteema">'
-           "<span></span><span></span><span></span></button></h1>"]
-    if settings.get("subtitle"):
-        out.append(f"        <p><em>{html.escape(settings['subtitle'])}</em></p>")
-    out.append("    </header>")
+           "<span></span><span></span><span></span></button></h1>",
+           "    </header>"]
 
     for heading, line_no, tiles in sections:
         out += ["", f'    <div class="text-break"><em>{html.escape(heading)}</em></div>']
         if not tiles:
-            continue                         # heading only, e.g. "Coming soon..."
+            continue                         # heading only, no drawings
         size = TILE_SIZES.get(len(tiles), DEFAULT_TILE_SIZE)
         if len(tiles) not in TILE_SIZES:
             warn(GALLERY_MD, line_no, f"section '{heading}' has {len(tiles)} drawings; "
@@ -358,6 +356,10 @@ def build_gallery():
         out += ["", '    <div class="gallery">']
         out += [tile_html(size, *tile) for tile in tiles]
         out.append("    </div>")
+
+    # bottom bar: the "footer:" line from gallery.md
+    if settings.get("footer"):
+        out += ["", f'    <footer class="bottombar">{html.escape(settings["footer"])}</footer>']
 
     out.append("    " + END_MARKER)
     return settings.get("title", ""), "\n".join(out)

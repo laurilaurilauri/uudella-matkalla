@@ -1,6 +1,6 @@
 ---
 title: Matkalla
-subtitle: © LAURI PRUDANT 2026
+footer: © Lauri Prudant 2026
 ---
 
 ## Levon ja tekemisen hetket
@@ -54,5 +54,3 @@ subtitle: © LAURI PRUDANT 2026
 ![Kuninkaat](../images/kuninkaat.jpg)
 ![Elokaupunki](../images/elokaupunki.jpg)
 ![Nuotio](../images/nuotio.jpg)
-
-## Coming soon...

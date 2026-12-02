@@ -7,13 +7,13 @@ Background and ground rules are in CLAUDE.md. Lauri makes all commits himself.
 
 ## Last completed
 
-- Visual update, step 2 of 4: the front page has the new top bar ("Matkalla" + three dots) with the four colour themes; clicking the dots switches theme. The first divider line is gone. "© LAURI PRUDANT 2026" sits inside the bar for now and moves to the bottom bar in step 3. Changed: build.py (header), gallery.css, gallery.js, index.html.
+- Visual update, step 3 of 4: "Coming soon" is replaced by the bottom bar with "© Lauri Prudant 2026" in the theme colours. Its text is the "footer:" line at the top of content/gallery.md. Changed: content/gallery.md, build.py, gallery.css, index.html, README.md.
 
 ## Next actions
 
 ### Visual update
 
-Designed and approved on a test page: ignore-from-git/testisivu.html (open it in a browser to see the result). Next: move it into the real site in small steps, one commit each: 1. fonts and section headings (done), 2. top bar with the themes (done), 3. bottom bar, 4. story pages.
+Designed and approved on a test page: ignore-from-git/testisivu.html (open it in a browser to see the result). Next: move it into the real site in small steps, one commit each: 1. fonts and section headings (done), 2. top bar with the themes (done), 3. bottom bar (done), 4. story pages.
 
 What was decided:
 
@@ -56,7 +56,7 @@ What was decided:
 - **Instructions for adding work stay in README.md**, not in a separate file: one place to keep up to date.
 - **No naming check in build.py.** Considered a warning for badly named files, but left out: it's not essential, and checking names by eye is easy. build.py stays shorter.
 - **Markdown and a small Python script.** Jekyll was considered, but it brings its own folder rules and template language, and the site would be harder to understand.
-- **Front page file:** the top block holds the site title and copyright line. Each "##" heading is a gallery section; each image line is a drawing. A heading with no images is shown on its own (like "Coming soon...").
+- **Front page file:** the top block holds the site title and the bottom bar text ("footer:"). Each "##" heading is a gallery section; each image line is a drawing. A heading with no images is shown on its own.
 - **Story links** in the front page file point to the story's Markdown file, so they can be clicked in Typora. The script turns them into links to the web pages.
 - **Story files:** the top block holds the title and the audio file. The drawing is an ordinary image line in the text, so Typora shows it while writing. The file name becomes the page address.
 - **Formatting in stories:** paragraphs, italic and bold only. Other elements (subheadings, lists, links) are added when actually needed, each with styling Lauri approves – otherwise they would look out of place on the site.

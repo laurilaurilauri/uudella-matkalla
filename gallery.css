@@ -32,15 +32,6 @@ body {
     margin: 0;
 }
 
-/* the text under the title (moves to the bottom bar in the next step) */
-header p {
-    font-weight: 300;
-    font-size: 1.1rem;
-    color: var(--text);
-    margin: 0;
-}
-header p em { font-style: normal; }
-
 /* the three dots after "Matkalla": one button, clicking changes the theme */
 .dots {
     background: none; border: 0; padding: 0;
@@ -119,6 +110,18 @@ header p em { font-style: normal; }
     margin-top: 100px;
 }
 .text-break em { font-style: normal; }   /* section headings without italics */
+
+/* BOTTOM BAR: the "footer:" text from gallery.md, in the theme colours */
+.bottombar {
+    margin: 140px -40px -40px;   /* space above it; full width and down to the bottom edge */
+    padding: 137px 40px;         /* bar height: space above and below the text / sides */
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Urbanist', sans-serif;
+    font-size: 3.3rem;           /* text size (phones: see mobile part below) */
+    font-weight: 800;            /* 700 = bold, 900 = heaviest */
+}
+
 /* 6. ANIMATION */
 @keyframes fadeIn {
     from { opacity: 0; }
@@ -139,6 +142,9 @@ header p em { font-style: normal; }
 @media (max-width: 768px) {
     /* top bar on phones: a little less space above and below the title */
     .topbar { padding-top: calc(0.26em + 40px); padding-bottom: calc(0.33em + 40px); }
+
+    /* bottom bar text on phones: same size as "Matkalla" in the top bar */
+    .bottombar { font-size: 10.8vw; }
 
     .text-break {
         font-size: 1.75rem;   /* heading size on phones, a bit smaller */

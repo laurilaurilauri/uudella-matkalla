@@ -74,7 +74,8 @@ In `content/gallery.md`, a `##` heading starts a section and each image line is 
 - The name in `[...]` is the drawing's name (alt text).
 - The middle line is a drawing that opens a story: the image wrapped in a link to the story's `.md` file. In Typora: select the image, Cmd+K, choose the file.
 - A section should have **2 or 3 drawings**: the mobile layout is made for those. Three are shown large, two are shown huge.
-- A `##` heading with no images is shown on its own (like "Coming soon...").
+- A `##` heading with no images is shown on its own, as a heading without drawings.
+- The `footer:` line in the top block is the text in the bottom bar (e.g. `© Lauri Prudant 2026`).
 
 ### 4. Build and check
 
