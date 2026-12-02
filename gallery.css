@@ -78,8 +78,9 @@ h1 {
     grid-column: 1 / -1;  /*Spans the whole width */
     padding-top: 60px;
     padding-bottom: 80px;
-    font-size: 1.5rem;
-    font-weight: 300;       /* Light */
+    font-family: 'Urbanist', sans-serif;  /* section heading font */
+    font-size: 2rem;        /* heading size (phones: see mobile part below) */
+    font-weight: 200;       /* 100 = thinnest, 400 = normal, 700 = bold */
     text-align: center;
     border-top: 1px solid #999999;   /* divider line above each section (was #505050) */
     margin-top: 100px;
@@ -104,6 +105,7 @@ h1 {
 /* mobile gallery: make every item uniform size */
 @media (max-width: 768px) {
     .text-break {
+        font-size: 1.75rem;   /* heading size on phones, a bit smaller */
         padding-top: 20px;
         padding-bottom: 20px;
         margin-top: 40px;

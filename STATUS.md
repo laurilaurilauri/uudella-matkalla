@@ -3,76 +3,39 @@
 Where the site restructuring stands, so work can continue in a later session.
 Background and ground rules are in CLAUDE.md. Lauri makes all commits himself.
 
-*Last updated: 16 November 2026*
+*Last updated: 2 December 2026*
 
 ## Last completed
 
-- Section headings on the front page and the line under the title (© LAURI PRUDANT 2026) are now Light (weight 300) and not italic, instead of italic (headings also bold). 200 was too faint. The line under the title is also a little larger (1.1 × normal size). Story titles are less bold: Medium (500) instead of Bold (700). The divider lines between sections are a lighter grey (#999999 instead of #505050). Changed: gallery.css and style.css.
+- Visual update, step 1 of 4: section headings on the front page are now Urbanist, weight 200, 2rem (1.75rem on phones). Changed: index.html (Urbanist font link) and gallery.css.
 
 ## Next actions
 
 ### Visual update
 
-(one longer design session, top bar + bottom bar + colours + font together, so they match). Sketches: ulkoasukokeilu.pdf in OneDrive (Random omia juttuja → nettisivuun liittyvää).
+Designed and approved on a test page: ignore-from-git/testisivu.html (open it in a browser to see the result). Next: move it into the real site in small steps, one commit each: 1. fonts and section headings (done), 2. top bar with the themes, 3. bottom bar, 4. story pages.
 
-- **Color schemes**
+What was decided:
 
-  - Four alternating color schemes, that change when refreshing the site or pressing any of the three dots that follow the "Matkalla" text in the header
-
-    - First
-      - text: `#ECEDDD` (warm off-white, cream)
-      - dots: `#4A3E96` (deep indigo-violet)
-      - background: `#73BCBB` (soft muted teal)
-    - Second
-      - text: `#83B5B3` (soft sage teal)
-      - dots: `#7B7084` (muted dusty mauve, grey-purple)
-      - background: `#F4ECD7` (warm cream, parchment)
-    - Third
-      - text: `#F4ECD7` (warm cream, parchment)
-      - dots: `#D99ADC` (soft orchid pink-lilac)
-      - background: `#7B7084` (muted dusty mauve, grey-purple)
-
-    - Fourth
-      - text: `#7B7084` (muted dusty mauve, grey-purple)
-      - dots: `#D99ADC` (soft orchid pink-lilac)
-      - background: `#F7D18E` (warm pale amber, honey yellow)
-    - Fifth (optional, should be 4 in total in any case)
-      - text: `#7E727A` (warm taupe grey, slightly rosy)
-      - dots: `#E7EAEF` (pale cool grey, near-white with a hint of blue)
-      - background: `#EAA2AD` (dusty rose pink)
-
-- **Page background**:
-
-  - Stays white as it currently is, gives the images a nice floating vibe since you can't see where their frame ends
-
-- **Top bar** 
-
-  - Font change, to "Urbanist". Examples are in my planning powerpoint. Much larger font, heavier, not in all-caps anymore, follows the color schemes specified above
-  - Matkalla text followed by three large dots
-    - Matkalla text one color, the three dots another, the top bar background a third
-    - "Lauri Prudant 2026" text moves to the bottom bar of the site
-  - In the future, the bar could stay visible when scrolling, showing "Matkalla". Inspired by [Kansallisgalleria](https://kokoelma.kansallisgalleria.fi/en/)
-
-- **Bottom bar** with some information, in an accent colour that matches the top bar, replaces current "Coming soon" section completely
-
-  - In the future with a wide, horizontal drawing, for a distinct and professional feel
-
-- **Colour scheme:** 
-
-  - the idea is to use 3-4 color schemes that change the accent colors of the page plus the top bar and bottom bar
-
-- **Font:** Inspiration found! [Espoon teatteri](https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/), looks so nice
-
-  - chose to go with "Urbanist"
-  - Whole gallery section uses "Urbanist". Headers of stories changed to "Urbanist" too, but the main text remains as "Inter" for readability
-
-- **How:** first a separate test page with 2–3 versions, checked on desktop and phone. Only the chosen version goes into the site. Story pages get the same colours and font.
+- **Four colour themes** (from otsikot-parhaat.pptx, slides 3–6). Each has a bar background, a text colour and a dot colour:
+  1. teal #58BEBC, cream text #ECEDDB, indigo dots #4C3D9B
+  2. parchment #F6ECD5, sage teal text #74B7B4, mauve dots #7D6F86
+  3. mauve #7D6F86, parchment text #F6ECD5, orchid dots #E496E0
+  4. amber #FFCF84, mauve text #7D6F86, parchment dots #F6ECD5
+- **Switching:** the page opens with a random theme. Clicking the dots goes to the next one in order (1 → 2 → 3 → 4 → 1) with the same fade-in as when the page opens.
+- **Page background** stays white.
+- **Top bar:** full width, in the theme colours. "Matkalla" in Urbanist Bold, not all-caps, followed by three round dots, all centred together. Its size follows the screen width. The bar reaches down to where the first divider line was; that divider is gone.
+- **Section headings:** Urbanist, weight 200, 2rem (1.75rem on phones). No dots after them (tried, looked better without).
+- **Bottom bar:** replaces "Coming soon". Theme colours, "© Lauri Prudant 2026" in Urbanist 800, 3.3rem (on phones the same size as "Matkalla").
+- **Story pages:** titles to Urbanist, body text stays Inter. Colours still to be decided.
 
 ### Other ideas
 
 - Possibly using a very large font size when user opens website, with a colored "Matkalla" header?
   - When scrolls down, the header shrinks into a small top bar
 - Self-drawn header to the site?
+- Top bar stays visible when scrolling, showing "Matkalla" (like [Kansallisgalleria](https://kokoelma.kansallisgalleria.fi/en/)).
+- A wide, horizontal drawing in the bottom bar.
 
 ## Later
 
