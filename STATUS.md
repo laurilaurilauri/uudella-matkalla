@@ -7,13 +7,13 @@ Background and ground rules are in CLAUDE.md. Lauri makes all commits himself.
 
 ## Last completed
 
-- Renamed style.css to stories.css, so the name says which pages it styles. Links updated in templates/story.html, the story pages (via build.py) and README.md.
+- Visual update finished: the music button on story pages is now a light grey pill (#ebebeb, Inter, no border). Theme-coloured versions were tried, but the text was hard to read in some themes. Changed: stories.css.
 
 ## Next actions
 
 ### Visual update
 
-Designed and approved on a test page: ignore-from-git/testisivu.html (open it in a browser to see the result). Next: move it into the real site in small steps, one commit each: 1. fonts and section headings (done), 2. top bar with the themes (done), 3. bottom bar (done), 4a. story page fonts (done), 4b. theme colours on story pages (done).
+Designed and approved on a test page: ignore-from-git/testisivu.html (open it in a browser to see the result). Next: move it into the real site in small steps, one commit each: 1. fonts and section headings (done), 2. top bar with the themes (done), 3. bottom bar (done), 4a. story page fonts (done), 4b. theme colours on story pages (done), music button (done). Everything is in; Lauri may still tweak details by hand.
 
 What was decided:
 

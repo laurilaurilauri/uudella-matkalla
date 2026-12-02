@@ -21,19 +21,20 @@
 
 /* music button styling */
 #music-toggle {
-    font-family: inherit;
+    font-family: inherit;         /* Inter, same as the story text */
+    font-weight: 400;             /* normal; 500 = slightly heavier */
     margin-top: 1px; /* small margin to separate from text */
-    padding: 8px 16px;
-    background-color: #f2f2f2;
+    padding: 10px 22px;           /* button size: top/bottom, sides */
+    background-color: #ebebeb;    /* light grey */
     color: #000;
-    border: 1px solid #000;
-    border-radius: 4px;
+    border: 0;                    /* no outline */
+    border-radius: 999px;         /* fully rounded ends (pill shape) */
     cursor: pointer;
     display: inline-block;
 }
 
 #music-toggle:hover {
-    background-color: #e0e0e0;
+    background-color: #e0e0e0;    /* a bit darker under the mouse */
 }
         
         /* Mobile responsive */
