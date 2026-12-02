@@ -7,13 +7,13 @@ Background and ground rules are in CLAUDE.md. Lauri makes all commits himself.
 
 ## Last completed
 
-- Visual update, step 3 of 4: "Coming soon" is replaced by the bottom bar with "© Lauri Prudant 2026" in the theme colours. Its text is the "footer:" line at the top of content/gallery.md. Changed: content/gallery.md, build.py, gallery.css, index.html, README.md.
+- Visual update, step 4a: on story pages the title and the "← TAKAISIN TAIDEGALLERIAAN" link are now Urbanist; the story text stays Inter. Changed: style.css.
 
 ## Next actions
 
 ### Visual update
 
-Designed and approved on a test page: ignore-from-git/testisivu.html (open it in a browser to see the result). Next: move it into the real site in small steps, one commit each: 1. fonts and section headings (done), 2. top bar with the themes (done), 3. bottom bar (done), 4. story pages.
+Designed and approved on a test page: ignore-from-git/testisivu.html (open it in a browser to see the result). Next: move it into the real site in small steps, one commit each: 1. fonts and section headings (done), 2. top bar with the themes (done), 3. bottom bar (done), 4a. story page fonts (done), 4b. maybe theme colours on story pages (not decided).
 
 What was decided:
 
@@ -27,7 +27,7 @@ What was decided:
 - **Top bar:** full width, in the theme colours. "Matkalla" in Urbanist Bold, not all-caps, followed by three round dots, all centred together. Its size follows the screen width. The bar reaches down to where the first divider line was; that divider is gone.
 - **Section headings:** Urbanist, weight 200, 2rem (1.75rem on phones). No dots after them (tried, looked better without).
 - **Bottom bar:** replaces "Coming soon". Theme colours, "© Lauri Prudant 2026" in Urbanist 800, 3.3rem (on phones the same size as "Matkalla").
-- **Story pages:** titles to Urbanist, body text stays Inter. Colours still to be decided.
+- **Story pages:** title and back link in Urbanist, body text stays Inter. Idea for 4b: the ripple dots and the music button in the theme colours, with the same theme as on the front page (try on a test copy first).
 
 ### Other ideas
 

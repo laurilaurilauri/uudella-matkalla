@@ -1,14 +1,16 @@
-        @import url(https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap);
+        @import url(https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Urbanist:wght@100..900&display=swap);  /* fonts: Inter (text) + Urbanist (title, back link) */
 
         body { padding: 40px; font-family: 'Inter', sans-serif; animation: fadeIn 1s ease-out; }
         @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
         
         .container { max-width: 1000px; margin: 0 auto; display: flex; gap: 50px; align-items: flex-start; }
-        .back-link { display: block; margin-bottom: 40px; text-decoration: none; color: #000; font-weight: bold; }
+        .back-link { display: block; margin-bottom: 40px; text-decoration: none; color: #000; font-weight: bold;
+                     font-family: 'Urbanist', sans-serif; }  /* back link font */
         .story-image { width: 600px; flex-shrink: 0; }
         .story-image img { width: 100%; border: 1px solid #fcf9f9; }
         .story-text { flex: 1; line-height: 1.6; margin-top: 80px; /* Adjust this value to set text height */ }
-        .story-text h1 { font-weight: 500; } /* story title: Medium, less bold than the default 700 */
+        .story-text h1 { font-weight: 500;  /* story title: Medium, less bold than the default 700 */
+                         font-family: 'Urbanist', sans-serif; }  /* title font; the story text stays Inter */
         
         .music-credit {
             margin-top: 30px;
