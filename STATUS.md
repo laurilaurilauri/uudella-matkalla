@@ -7,13 +7,13 @@ Background and ground rules are in CLAUDE.md. Lauri makes all commits himself.
 
 ## Last completed
 
-- Visual update, step 4b: the theme colours are now in one shared file, themes.css, used by the front page and the story pages. On story pages the dots that pulse over the drawing while the music plays use the theme colour (70 % strength; theme 4 uses mauve because cream was invisible). The story page uses the same theme as the front page. Changed: themes.css (new), gallery.css, gallery.js, style.css, audio.js, templates/story.html, index.html, stories.
+- Renamed style.css to stories.css, so the name says which pages it styles. Links updated in templates/story.html, the story pages (via build.py) and README.md.
 
 ## Next actions
 
 ### Visual update
 
-Designed and approved on a test page: ignore-from-git/testisivu.html (open it in a browser to see the result). Next: move it into the real site in small steps, one commit each: 1. fonts and section headings (done), 2. top bar with the themes (done), 3. bottom bar (done), 4a. story page fonts (done), 4b. theme colours on story pages (done). Next: rename style.css to stories.css (own commit).
+Designed and approved on a test page: ignore-from-git/testisivu.html (open it in a browser to see the result). Next: move it into the real site in small steps, one commit each: 1. fonts and section headings (done), 2. top bar with the themes (done), 3. bottom bar (done), 4a. story page fonts (done), 4b. theme colours on story pages (done).
 
 What was decided:
 
@@ -64,7 +64,7 @@ What was decided:
 - **No intro text** on the front page for now.
 - **The script is written from scratch**; the earlier draft wasn't found.
 - **Colour themes in one file (themes.css)**, loaded by both the front page and the story pages, so a colour is only changed in one place.
-- **Styling stays split** between the front page and the story pages. They look different, so this is fine. Front page: gallery.css and gallery.js. Story pages: style.css and audio.js.
+- **Styling stays split** between the front page and the story pages. They look different, so this is fine. Front page: gallery.css and gallery.js. Story pages: stories.css and audio.js.
 - **Safety:** the script stops without changing anything if an image, audio file or story is missing or misspelled.
 - **Audio is optional.** Not every drawing has a soundscape. A story without one leaves out the music button and the credit line instead of showing a button that does nothing.
 
