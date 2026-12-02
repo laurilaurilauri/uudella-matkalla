@@ -136,10 +136,10 @@ body {
 /* mobile gallery: make every item uniform size */
 @media (max-width: 768px) {
     /* top bar on phones: a little less space above and below the title */
-    .topbar { padding-top: calc(0.26em + 40px); padding-bottom: calc(0.33em + 40px); }
+    .topbar { font-size: 14.0vw; padding-top: calc(0.26em + 40px); padding-bottom: calc(0.33em + 40px); }
 
     /* bottom bar text on phones: same size as "Matkalla" in the top bar */
-    .bottombar { font-size: 10.8vw; }
+    .bottombar { font-size: 8.5vw; }
 
     .text-break {
         font-size: 1.75rem;   /* heading size on phones, a bit smaller */
