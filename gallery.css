@@ -8,24 +8,57 @@ body {
     /*animation: fadeIn 3s ease-out; /* Initial fade-in animation, taken out to improve snappiness */
 }
 
-header {
-    text-align: center;
-    margin-bottom: 80px;
+/* COLOUR THEMES: bar background, "Matkalla" text, dots.
+   gallery.js picks one at random and the dots switch to the next. */
+[data-theme="1"] { --bg: #58BEBC; --text: #ECEDDB; --dots: #4C3D9B; }  /* teal */
+[data-theme="2"] { --bg: #F6ECD5; --text: #74B7B4; --dots: #7D6F86; }  /* parchment */
+[data-theme="3"] { --bg: #7D6F86; --text: #F6ECD5; --dots: #E496E0; }  /* mauve */
+[data-theme="4"] { --bg: #FFCF84; --text: #7D6F86; --dots: #F6ECD5; }  /* amber */
+
+/* TOP BAR */
+.topbar {
+    margin: -40px -40px 0;      /* full width: cancels the page's 40px padding */
+    background: var(--bg);
+    text-align: center;          /* "Matkalla" + dots centred together */
+    font-family: 'Urbanist', sans-serif;
+    font-size: 10.8vw;           /* title size, follows the screen width (vw = % of width) */
+    padding: calc(0.26em + 44px) 0.45em calc(0.33em + 44px);  /* bar height: space above / sides / below */
+}
+.topbar h1 {
+    font-size: 1em;              /* = the size set on .topbar above */
+    font-weight: 700;            /* Urbanist Bold */
+    line-height: 1.2;
+    color: var(--text);
+    margin: 0;
 }
 
-/* the text under the title: matches the section headings (Light, no italics) */
+/* the text under the title (moves to the bottom bar in the next step) */
 header p {
     font-weight: 300;
-    font-size: 1.1rem;      /* a little larger than the normal 1rem */
+    font-size: 1.1rem;
+    color: var(--text);
+    margin: 0;
 }
 header p em { font-style: normal; }
 
-h1 {
-    font-size: 3rem;
-    letter-spacing: -2px;
-    text-transform: uppercase;
-    margin: 0;
+/* the three dots after "Matkalla": one button, clicking changes the theme */
+.dots {
+    background: none; border: 0; padding: 0;
+    margin-left: 0.1em;          /* gap between the last "a" and the first dot */
+    font: inherit;
+    cursor: pointer;
 }
+.dots span {
+    display: inline-block;
+    width: 0.39em; height: 0.39em;   /* dot size, relative to the title size */
+    margin-right: 0.13em;            /* gap between dots */
+    border-radius: 50%;              /* makes the square round */
+    background: var(--dots);
+}
+.dots span:last-child { margin-right: 0; }
+
+/* first section heading: no divider line, sits right under the bar */
+.topbar + .text-break { border-top: none; margin-top: 0; }
 
 /* 2. THE CREATIVE GRID */
 .gallery {
@@ -104,6 +137,9 @@ h1 {
 
 /* mobile gallery: make every item uniform size */
 @media (max-width: 768px) {
+    /* top bar on phones: a little less space above and below the title */
+    .topbar { padding-top: calc(0.26em + 40px); padding-bottom: calc(0.33em + 40px); }
+
     .text-break {
         font-size: 1.75rem;   /* heading size on phones, a bit smaller */
         padding-top: 20px;

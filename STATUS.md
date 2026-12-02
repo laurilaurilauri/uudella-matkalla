@@ -7,13 +7,13 @@ Background and ground rules are in CLAUDE.md. Lauri makes all commits himself.
 
 ## Last completed
 
-- Visual update, step 1 of 4: section headings on the front page are now Urbanist, weight 200, 2rem (1.75rem on phones). Changed: index.html (Urbanist font link) and gallery.css.
+- Visual update, step 2 of 4: the front page has the new top bar ("Matkalla" + three dots) with the four colour themes; clicking the dots switches theme. The first divider line is gone. "© LAURI PRUDANT 2026" sits inside the bar for now and moves to the bottom bar in step 3. Changed: build.py (header), gallery.css, gallery.js, index.html.
 
 ## Next actions
 
 ### Visual update
 
-Designed and approved on a test page: ignore-from-git/testisivu.html (open it in a browser to see the result). Next: move it into the real site in small steps, one commit each: 1. fonts and section headings (done), 2. top bar with the themes, 3. bottom bar, 4. story pages.
+Designed and approved on a test page: ignore-from-git/testisivu.html (open it in a browser to see the result). Next: move it into the real site in small steps, one commit each: 1. fonts and section headings (done), 2. top bar with the themes (done), 3. bottom bar, 4. story pages.
 
 What was decided:
 
