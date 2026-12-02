@@ -7,7 +7,7 @@ Background and ground rules are in CLAUDE.md. Lauri makes all commits himself.
 
 ## Last completed
 
-- Visual update finished: the music button on story pages is now a light grey pill (#ebebeb, Inter, no border). Theme-coloured versions were tried, but the text was hard to read in some themes. Changed: stories.css.
+- Visual update finished: the music button on story pages is now light grey (#e6e6e6, Inter, no border) with the original slightly rounded shape; a pill shape was tried. Theme-coloured versions were tried, but the text was hard to read in some themes. Changed: stories.css.
 
 ## Next actions
 

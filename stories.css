@@ -24,17 +24,17 @@
     font-family: inherit;         /* Inter, same as the story text */
     font-weight: 400;             /* normal; 500 = slightly heavier */
     margin-top: 1px; /* small margin to separate from text */
-    padding: 10px 22px;           /* button size: top/bottom, sides */
-    background-color: #ebebeb;    /* light grey */
+    padding: 8px 16px;            /* button size: top/bottom, sides */
+    background-color: #e6e6e6;    /* light grey */
     color: #000;
     border: 0;                    /* no outline */
-    border-radius: 999px;         /* fully rounded ends (pill shape) */
+    border-radius: 4px;           /* slightly rounded corners (999px = pill shape) */
     cursor: pointer;
     display: inline-block;
 }
 
 #music-toggle:hover {
-    background-color: #e0e0e0;    /* a bit darker under the mouse */
+    background-color: #dbdbdb;    /* a bit darker under the mouse */
 }
         
         /* Mobile responsive */
