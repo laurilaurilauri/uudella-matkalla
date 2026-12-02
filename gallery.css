@@ -8,12 +8,7 @@ body {
     /*animation: fadeIn 3s ease-out; /* Initial fade-in animation, taken out to improve snappiness */
 }
 
-/* COLOUR THEMES: bar background, "Matkalla" text, dots.
-   gallery.js picks one at random and the dots switch to the next. */
-[data-theme="1"] { --bg: #58BEBC; --text: #ECEDDB; --dots: #4C3D9B; }  /* teal */
-[data-theme="2"] { --bg: #F6ECD5; --text: #74B7B4; --dots: #7D6F86; }  /* parchment */
-[data-theme="3"] { --bg: #7D6F86; --text: #F6ECD5; --dots: #E496E0; }  /* mauve */
-[data-theme="4"] { --bg: #FFCF84; --text: #7D6F86; --dots: #F6ECD5; }  /* amber */
+/* The colour themes (var(--bg), var(--text), var(--dots)) are in themes.css */
 
 /* TOP BAR */
 .topbar {

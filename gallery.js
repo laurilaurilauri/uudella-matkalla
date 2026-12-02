@@ -35,17 +35,19 @@ document.addEventListener('click', function(e) {
     }
 });
 
-// COLOUR THEMES (colours are in gallery.css)
+// COLOUR THEMES (colours are in themes.css)
 // Opens with a random theme; each click on the dots goes to the next one: 1 → 2 → 3 → 4 → 1
 const THEME_COUNT = 4;
 let theme = Math.floor(Math.random() * THEME_COUNT) + 1;
 document.documentElement.dataset.theme = theme;
+sessionStorage.setItem('theme', theme);               // remembered while the tab is open, for the story pages
 
 const dots = document.querySelector('.dots');
 if (dots) {
     dots.addEventListener('click', function () {
         theme = theme % THEME_COUNT + 1;              // next theme, back to 1 after the last
         document.documentElement.dataset.theme = theme;
+        sessionStorage.setItem('theme', theme);
         playFadeIn();                                 // same fade-in as when the page opens
     });
 }

@@ -7,13 +7,13 @@ Background and ground rules are in CLAUDE.md. Lauri makes all commits himself.
 
 ## Last completed
 
-- Visual update, step 4a: on story pages the title and the "← TAKAISIN TAIDEGALLERIAAN" link are now Urbanist; the story text stays Inter. Changed: style.css.
+- Visual update, step 4b: the theme colours are now in one shared file, themes.css, used by the front page and the story pages. On story pages the dots that pulse over the drawing while the music plays use the theme colour (70 % strength; theme 4 uses mauve because cream was invisible). The story page uses the same theme as the front page. Changed: themes.css (new), gallery.css, gallery.js, style.css, audio.js, templates/story.html, index.html, stories.
 
 ## Next actions
 
 ### Visual update
 
-Designed and approved on a test page: ignore-from-git/testisivu.html (open it in a browser to see the result). Next: move it into the real site in small steps, one commit each: 1. fonts and section headings (done), 2. top bar with the themes (done), 3. bottom bar (done), 4a. story page fonts (done), 4b. maybe theme colours on story pages (not decided).
+Designed and approved on a test page: ignore-from-git/testisivu.html (open it in a browser to see the result). Next: move it into the real site in small steps, one commit each: 1. fonts and section headings (done), 2. top bar with the themes (done), 3. bottom bar (done), 4a. story page fonts (done), 4b. theme colours on story pages (done). Next: rename style.css to stories.css (own commit).
 
 What was decided:
 
@@ -27,7 +27,7 @@ What was decided:
 - **Top bar:** full width, in the theme colours. "Matkalla" in Urbanist Bold, not all-caps, followed by three round dots, all centred together. Its size follows the screen width. The bar reaches down to where the first divider line was; that divider is gone.
 - **Section headings:** Urbanist, weight 200, 2rem (1.75rem on phones). No dots after them (tried, looked better without).
 - **Bottom bar:** replaces "Coming soon". Theme colours, "© Lauri Prudant 2026" in Urbanist 800, 3.3rem (on phones the same size as "Matkalla").
-- **Story pages:** title and back link in Urbanist, body text stays Inter. Idea for 4b: the ripple dots and the music button in the theme colours, with the same theme as on the front page (try on a test copy first).
+- **Story pages:** title and back link in Urbanist, body text stays Inter. The pulsing dots use the theme colour.
 
 ### Other ideas
 
@@ -63,6 +63,7 @@ What was decided:
 - **Drawing sizes:** three drawings in a section are shown large, two are shown huge. Any other number: large, plus a warning, because the mobile layout only handles two or three.
 - **No intro text** on the front page for now.
 - **The script is written from scratch**; the earlier draft wasn't found.
+- **Colour themes in one file (themes.css)**, loaded by both the front page and the story pages, so a colour is only changed in one place.
 - **Styling stays split** between the front page and the story pages. They look different, so this is fine. Front page: gallery.css and gallery.js. Story pages: style.css and audio.js.
 - **Safety:** the script stops without changing anything if an image, audio file or story is missing or misspelled.
 - **Audio is optional.** Not every drawing has a soundscape. A story without one leaves out the music button and the credit line instead of showing a button that does nothing.

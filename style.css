@@ -54,7 +54,7 @@
     position: absolute;
     top: 50%; left: 50%;
     width: 20px; height: 20px;
-    background: rgba(83, 108, 180, 0.4);
+    background: color-mix(in srgb, var(--pulse, rgb(83,108,180)) 70%, transparent);  /* theme pulse colour (themes.css), 70 % strength */
     border-radius: 50%;
     transform: translate(-50%, -50%) scale(0);
     animation: none;
@@ -73,7 +73,7 @@
     width: 20px;
     height: 20px;
     border-radius: 50%;
-    background: rgba(83,108,180,0.4);
+    background: color-mix(in srgb, var(--pulse, rgb(83,108,180)) 70%, transparent);  /* theme pulse colour (themes.css), 70 % strength */
     transform: scale(0);
     animation: pulseAnim 2s ease-out forwards;
     pointer-events: none;

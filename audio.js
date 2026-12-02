@@ -1,3 +1,8 @@
+// COLOUR THEME (colours are in themes.css): the same theme as on the front page,
+// or a random one if the story was opened directly (e.g. from a shared link)
+document.documentElement.dataset.theme =
+    sessionStorage.getItem('theme') || Math.floor(Math.random() * 4) + 1;
+
 // script is loaded at the end of the body, so the elements already exist
 const audio = document.getElementById('background-music');
 const button = document.getElementById('music-toggle');

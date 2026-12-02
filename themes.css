@@ -1,0 +1,10 @@
+/* COLOUR THEMES – used by the front page and the story pages. Change colours only here.
+   bg    = top/bottom bar background
+   text  = "Matkalla" and the bottom bar text
+   dots  = the three dots after "Matkalla"
+   pulse = the dots over the drawing on story pages while the music plays
+   gallery.js picks a random theme; the dots switch to the next one; story pages use the same one (audio.js). */
+[data-theme="1"] { --bg: #58BEBC; --text: #ECEDDB; --dots: #4C3D9B; --pulse: #4C3D9B; }  /* teal */
+[data-theme="2"] { --bg: #F6ECD5; --text: #74B7B4; --dots: #7D6F86; --pulse: #7D6F86; }  /* parchment */
+[data-theme="3"] { --bg: #7D6F86; --text: #F6ECD5; --dots: #E496E0; --pulse: #E496E0; }  /* mauve */
+[data-theme="4"] { --bg: #FFCF84; --text: #7D6F86; --dots: #F6ECD5; --pulse: #7D6F86; }  /* amber: cream would vanish over the drawings, so mauve pulses */
