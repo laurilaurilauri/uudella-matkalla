@@ -22,11 +22,12 @@
 /* music button styling */
 #music-toggle {
     font-family: inherit;         /* Inter, same as the story text */
-    font-weight: 400;             /* normal; 500 = slightly heavier */
+    font-size: 1rem;                /* same size as the story text */
+    font-weight: 500;             /* normal; 500 = slightly heavier */
     margin-top: 1px; /* small margin to separate from text */
-    padding: 8px 16px;            /* button size: top/bottom, sides */
-    background-color: #e6e6e6d2;    /* light grey */
-    color: #000;
+    padding: 10px 16px;            /* button size: top/bottom, sides */
+    background-color: #8e8e8e;    /* light grey */
+    color: #ffffff;             /* white text */
     border: 0;                    /* no outline */
     border-radius: 4px;           /* slightly rounded corners (999px = pill shape) */
     cursor: pointer;
